@@ -15,4 +15,7 @@ This is a simple Student Marks Calculator using C++.
 C++
 
 ## Author
-Saranya V.
+Saranya V 
+
+## Future Improvement
+Add input validation and support for multiple students.
